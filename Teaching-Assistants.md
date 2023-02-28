@@ -11,7 +11,7 @@ You will:
 * add additional explanations for difficult topics, and ensure our learners feel comfortable in asking for help and know where to get answers
 * join sessions 15 minutes early, and if the session hasn’t been started by the instructor then start the session
 * ensure that the sessions are recorded and made available
-*_ note: you may want to volunteer your time to support students with questions out-of-hours_
+* _note: you may want to volunteer your time to support students with questions out-of-hours_
 
 ## Before the session 
 * Review the course material (and the session before in case there’s anything you may need to go over) and ensure that you have an understanding of it
