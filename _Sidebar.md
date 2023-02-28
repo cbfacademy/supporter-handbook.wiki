@@ -7,5 +7,12 @@
   - [[ Mentors ]]
 - [[ Finance ]]
 - [[ Tools We Use ]]
+  - [[ Academy Platform (LMS) ]]
+  - [[ Zoom ]]
+  - [[ Slack ]]
+  - [[ Google Drive ]]
+  - [[ GitHub ]] 
 - [[ Policies ]]
+  - [[ Code of Conduct ]]
+  - [[ Privacy Policy ]]
 
