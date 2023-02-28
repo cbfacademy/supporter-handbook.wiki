@@ -15,6 +15,10 @@ If you need to calculate if you fall within IR35 you can check here: [https://ww
 
 _This may differ depending on the course._
 
+***
+
+Please see the sections below for guidance on how to invoice for your sessions (where relevant):
+
 ## Information to include on invoices 
 **Coding Black Females' Information**
 * Company Name: Coding Black Females Ltd
