@@ -34,6 +34,8 @@ Also, please check the following:
 * That you're able to share your screen on Zoom
 * That you know how to create breakout rooms
 
+There is information [here](Zoom) on connecting to Zoom. 
+
 ## During the Session
 * Run the session on Zoom and record to the cloud (recordings to the cloud end up on the CBF Academy Learning platform automatically)
 * Run the registration poll
