@@ -1,5 +1,3 @@
-# About CBF
-
 ## Mission
 Our mission is to grow the community of black women in software development and technical roles, from entry-level to executive level. We are actively removing the barriers to entering the industry and progressing within roles.
 
