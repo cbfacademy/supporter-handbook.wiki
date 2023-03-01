@@ -11,7 +11,6 @@ If you need to calculate if you fall within IR35 you can check here: [https://ww
 * Teaching Assistants - £25/hour
 * Instructors - £50/hour
 * Mentors - voluntary
-* Slack supporters - voluntary
 
 _This may differ depending on the course._
 
