@@ -11,6 +11,7 @@ You will:
   * initiating breakout rooms
 * use your expertise to explain difficult concepts
 * join sessions 15 minutes early
+* ensure that Zoom sessions are being recorded to the cloud
 * help our learners to feel comfortable in asking for help and know where to get answers
 * _note: you may want to volunteer your time to support students with questions out-of-hours_
 
