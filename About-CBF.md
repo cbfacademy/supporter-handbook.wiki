@@ -18,6 +18,9 @@ This year, our goal is to have:
 
 ***
 ## Meet The HQ Team
+
+<img width="500" alt="CBF HQ Team" src="https://user-images.githubusercontent.com/18250108/222121020-6e75f7d8-8312-4fb7-bc87-fa7ad2cd5ba8.png">
+
 Key points of contact on the HQ team are: 
 * Partnerships - Charlene
 * Academy - Efua
