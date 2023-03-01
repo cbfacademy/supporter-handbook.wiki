@@ -14,6 +14,9 @@ Our intense accelerators to enable a range of people to upskill. These are typic
 ## Short Courses
 Our short courses enable a range of people to upskill and explore new areas. Our short courses typically last between 6-10 weeks part-time. 
 
+
+_More specific course information including the curriculum and course slides will be shared with you by your Programme/Project Manager._
+
 ***
 
 # Enrichment Sessions
