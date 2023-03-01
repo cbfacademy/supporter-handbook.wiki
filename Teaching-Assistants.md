@@ -16,7 +16,7 @@ You will:
 ## Before the session 
 * Review the course material (and the session before in case there’s anything you may need to go over) and ensure that you have an understanding of it
 * Join the session 15 minutes early
-* Ensure you have access to the relevant [tools](Tools We Use)
+* Ensure you have access to the relevant tools
 * If you did not run the previous session, please check with the instructor or the relevant teaching assistants to know whether there were any concerns, updates or alerts relevant to your session. They will usually have added an update to the Slack team channel for your course
 
 ## Start of session
@@ -46,5 +46,5 @@ You will:
 
 ## Anything else?
 * If you're ill, please let the Instructor and Coding Black Females team know that you are unavailable so that they can arrange cover if needed
-* For invoicing and payment information, please refer to the [following section](Tools We Use).
+* For invoicing and payment information, please refer to the Finance page.
 * Email academy@codingblackfemales.com if you have any questions
