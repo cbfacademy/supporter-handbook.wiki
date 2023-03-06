@@ -43,3 +43,7 @@ Coding Black Females aims to pay invoices within 30 days. If you have any querie
 
 ## Uome (invoicing tool) 
 Uome is a platform allows users to quickly create invoices and to utilise the instant messaging feature to get quick answers about any queries. You can submit your invoices via Uome once you've created a profile.
+
+[How to set up your Uome profile](https://drive.google.com/file/d/1HtUle2EWPqOfa83FyuOTczIGW3Cei2Ma/view?usp=share_link)
+[How to raise an invoice](https://drive.google.com/file/d/1730TEVG8Dm05ZzRZeP5NHwIF7E0oSIyN/view?usp=share_link)
+
