@@ -1,3 +1,4 @@
+/*
 On this page, you will find financial information re freelancing for CBF Academy. 
 
 ## IR35
@@ -46,3 +47,4 @@ Uome is a platform allows users to quickly create invoices and to utilise the in
 
 * [How to set up your Uome profile](https://drive.google.com/file/d/1HtUle2EWPqOfa83FyuOTczIGW3Cei2Ma/view?usp=share_link)  
 * [How to raise an invoice](https://drive.google.com/file/d/1730TEVG8Dm05ZzRZeP5NHwIF7E0oSIyN/view?usp=share_link)
+*/
