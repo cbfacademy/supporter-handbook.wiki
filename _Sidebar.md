@@ -5,7 +5,6 @@
   - [[ Instructors ]]
   - [[ Teaching Assistants ]]
   - [[ Mentors ]]
-- [[ Finance ]]
 - [[ Tools We Use ]]
   - [[ Academy Platform (LMS) ]]
   - [[ Zoom ]]
