@@ -66,7 +66,6 @@ There is information [here](Zoom) on connecting to Zoom.
   * **Picture sharing:** Have everyone bring a picture that represents a favourite memory or something they love and share it with the group.
   * **Two-minute autobiography:** Give everyone two minutes to share a quick autobiography about themselves.
   * **Share a talent:** Have each person share a talent or hobby they have that they're proud of.
-***
 
 ## Anything Else
 * If you’re unable to teach
