@@ -1,19 +1,59 @@
-1. **Two truths and a lie:** Ask each person to introduce themselves by stating three things about themselves, one of which is a lie. The group has to guess which statement is the lie.
+Thank you so much for signing up to be an Instructor for the CBF Academy! Here’s a little guide for how to prepare and get the best out of this opportunity.
 
-2. **Deserted island:** Ask everyone what three things they would bring with them if they were stranded on a desert island.
+***
+# Expectations
+As an Instructor, you are expected to access the course material and ensure you are comfortable leading sessions, establish and maintain a productive learning environment, and answer any questions that students may have.
 
-3. **Bucket list:** Have everyone share something on their bucket list that they want to achieve.
+You will: 
+* lead our sessions, this means:
+  * starting the session
+  * navigating through the slides 
+  * initiating breakout rooms
+* use your expertise to explain difficult concepts
+* join sessions 15 minutes early
+* ensure that Zoom sessions are being recorded to the cloud
+* help our learners to feel comfortable in asking for help and know where to get answers
+* _note: you may want to volunteer your time to support students with questions out-of-hours_
 
-4. **This or that:** Ask a series of "this or that" questions, such as "cats or dogs," "coffee or tea," or "beach or mountains."
+## Before the module (bootcamps)
+Before the start of each module please do the following:
+* take a look at the course rota
+* ensure that you have an understanding of the course material (contact the course writer if necessary)
+* assess all of the course material to make sure you are comfortable delivering the content
+* gain access to the following:
+  * 1Password; this contains the login details for Zoom
+  * Course/Bootcamp Slides
+  * GitHub repo (if relevant)
 
-5. **What's in a name:** Ask each person to share the story behind their name.
+## Before the session
+Before each session, please have an understanding of the content you will be delivering for that session and the homework that you will be assigning to the students. Your Programme Manager will ensure that you have access to the appropriate materials for the programme that you are teaching.
 
-6. **Speed dating:** Pair people up and give them a set amount of time to get to know each other before switching partners.
+If helpful, find out who the writer was for your course or section of the course and reach out to them to discuss any part of the content that you have questions about.
 
-7. **Group story:** Start a story and have each person add a sentence or two to it, creating a collaborative story.
+Also, please check the following:
+* That you can log into Zoom with the credentials
+* That you're able to share your screen on Zoom
+* That you know how to create breakout rooms
 
-8. **Picture sharing:** Have everyone bring a picture that represents a favourite memory or something they love and share it with the group.
+There is information [here](Zoom) on connecting to Zoom. 
 
-9. **Two-minute autobiography:** Give everyone two minutes to share a quick autobiography about themselves.
+## During the Session
+* Run the session on Zoom and record to the cloud (recordings to the cloud end up on the CBF Academy Learning platform automatically)
+* Run the registration poll
+* Outline what you’ll be delivering at the start of the session
+* Clearly tell the students when the breaks will be during the session
+* Ask all supporters to identify themselves at the start of the session and rename their Zoom name to include (<role>) at the end
+  * e.g. Mary Jones (Instructor)
+  * e.g. Sam Smith (Teaching Assistant)
+* Split the class into breakout rooms with one per room. If possible breakout rooms should have 5-6 students
+* Try not to teach or show slides for more than 15 - 20 minutes at a time
 
-10. **Share a talent:** Have each person share a talent or hobby they have that they're proud of.
+## After the Session
+* Remind the student about any homework in the Slack channel for your course
+* Write up whether there were any concerns, updates or alerts relevant to your session and share these in Slack in the team channel, if the next session is going to be taught by someone else
+
+## Anything Else
+* If you’re unable to teach
+  * If you have a support Instructor, please reach out to them in the first instance to see if they can teach, and let your Project Manager know if confirmed. Otherwise please let the HQ team know as soon as possible so that they can arrange cover.
+* For invoicing and payment information, please refer to the [following section](Finance).
+* Email [academy@codingblackfemales.com](mailto:academy@codingblackfemales.com) if you have any questions
