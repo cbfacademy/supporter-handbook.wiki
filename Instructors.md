@@ -52,8 +52,27 @@ There is information [here](Zoom) on connecting to Zoom.
 * Remind the student about any homework in the Slack channel for your course
 * Write up whether there were any concerns, updates or alerts relevant to your session and share these in Slack in the team channel, if the next session is going to be taught by someone else
 
+## First Session
+* Make sure that students have set up their laptops with the appropriate developer environment for their course.
+
+* Consider using one of the following ice-breakers to help people get to know one another:
+  * **Two truths and a lie:** Ask each person to introduce themselves by stating three things about themselves, one of which is a lie. The group has to guess which statement is the lie.
+  * **Deserted island:** Ask everyone what three things they would bring with them if they were stranded on a desert island.
+  * **Bucket list:** Have everyone share something on their bucket list that they want to achieve.
+  * **This or that:** Ask a series of "this or that" questions, such as "cats or dogs," "coffee or tea," or "beach or mountains."
+  * **What's in a name:** Ask each person to share the story behind their name.
+  * **Speed dating:** Pair people up and give them a set amount of time to get to know each other before switching partners.
+  * **Group story:** Start a story and have each person add a sentence or two to it, creating a collaborative story.
+  * **Picture sharing:** Have everyone bring a picture that represents a favourite memory or something they love and share it with the group.
+  * **Two-minute autobiography:** Give everyone two minutes to share a quick autobiography about themselves.
+  * **Share a talent:** Have each person share a talent or hobby they have that they're proud of.
+***
+
 ## Anything Else
 * If you’re unable to teach
   * If you have a support Instructor, please reach out to them in the first instance to see if they can teach, and let your Project Manager know if confirmed. Otherwise please let the HQ team know as soon as possible so that they can arrange cover.
 * For invoicing and payment information, please refer to the [following section](Finance).
 * Email [academy@codingblackfemales.com](mailto:academy@codingblackfemales.com) if you have any questions
+
+***
+> 
