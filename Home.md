@@ -1,4 +1,4 @@
-# Welcome to the CBF Academy Supporter Handbook.
+# Welcome to the CBF Academy Supporter Handbook
 Here you can find all the information about supporting CBF Academy Programmes 
 
 ***
