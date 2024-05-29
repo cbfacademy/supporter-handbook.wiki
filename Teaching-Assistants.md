@@ -25,7 +25,8 @@ You will:
 * Identify the other supporters present during the session
 * Please update your name to 'Full Name (Teaching Assistant)' to make it clear to everyone on the session
 
-## During the session 
+## During the session
+* Keep your camera on during the session
 * Make sure that the session is being recorded in Zoom to the Cloud
 * Perform Red/Yellow/Green check-ins when necessary and ask learners to respond in the chat; this is to gauge whether learners are following the session
   * **Red**: Go over the content to make it clearer or easier to digest in the chat
@@ -45,6 +46,10 @@ You will:
 * Share your own experiences and help to build learners' confidence
 
 ## Anything else?
-* If you're ill, please let the Instructor and Coding Black Females team know that you are unavailable so that they can arrange cover if needed
+* You will be expected to attend all the sessions that you have been scheduled for
+* If you're unable to attend: 
+  * Please provide a minimum of 48 hours notice to allow time to arrange cover
+  * Please let the Instructor/s and Coding Black Females HQ team know that you are unavailable so that they can arrange cover if needed
+* Payment is given only for sessions that you attend. No payment can given for missed sessions due to sickness or other reasons
 * For invoicing and payment information, please refer to the Finance page.
 * Email academy@codingblackfemales.com if you have any questions
