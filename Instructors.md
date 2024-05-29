@@ -38,6 +38,7 @@ Also, please check the following:
 There is information [here](Zoom) on connecting to Zoom. 
 
 ## During the Session
+* Keep your camera on during the session
 * Run the session on Zoom and record to the cloud (recordings to the cloud end up on the CBF Academy Learning platform automatically)
 * Run the registration poll
 * Outline what you’ll be delivering at the start of the session
@@ -68,8 +69,11 @@ There is information [here](Zoom) on connecting to Zoom.
   * **Share a talent:** Have each person share a talent or hobby they have that they're proud of.
 
 ## Anything Else
-* If you’re unable to teach
+* You will be expected to attend all the sessions that you have been scheduled for 
+* If you’re unable to teach:
+  * Please provide a minimum of 48 hours notice if you're unable to attend a session, to allow time to arrange cover
   * If you have a support Instructor, please reach out to them in the first instance to see if they can teach, and let your Project Manager know if confirmed. Otherwise please let the HQ team know as soon as possible so that they can arrange cover.
+* Payment is given only for sessions that you attend. No payment can given for missed sessions due to sickness or other reasons
 * For invoicing and payment information, please refer to the [following section](Finance).
 * Email [academy@codingblackfemales.com](mailto:academy@codingblackfemales.com) if you have any questions
 
